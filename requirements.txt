@@ -1,0 +1,15 @@
+python-binance
+pandas
+numpy
+ta
+apscheduler
+cryptography
+matplotlib
+flask
+pytz
+yagmail
+scikit-learn
+joblib
+plotly
+streamlit
+python-dotenv
